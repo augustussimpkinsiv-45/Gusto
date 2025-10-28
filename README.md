@@ -1,0 +1,2 @@
+# Gusto
+SERVICE_ACCOUNT_FILE = 'service-account.json'
